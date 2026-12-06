@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+
+# Vite build output and local caches
+dist/
+.vite/
+.wrangler/
+coverage/
+*.tsbuildinfo
+
+# Local environment settings and secrets
+.env
+.env.*
+!.env.example
+
+# Python virtual environments and bytecode
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+
+# Logs and package-manager debug output
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
